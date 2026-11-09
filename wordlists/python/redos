@@ -1,0 +1,10 @@
+re.compile
+re.findall
+re.finditer
+re.fullmatch
+regex.compile
+re.match
+re.search
+re.split
+re.sub
+re.subn

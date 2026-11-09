@@ -1,0 +1,4 @@
+Pattern.compile
+Pattern.matches
+replaceAll
+replaceFirst

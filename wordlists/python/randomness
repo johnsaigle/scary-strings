@@ -1,0 +1,11 @@
+numpy.random
+random.choice
+random.choices
+random.getrandbits
+random.randint
+random.random
+random.randrange
+random.sample
+random.seed
+random.shuffle
+random.uniform

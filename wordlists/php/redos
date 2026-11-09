@@ -1,0 +1,13 @@
+mb_ereg
+mb_eregi
+mb_eregi_replace
+mb_ereg_match
+mb_ereg_replace
+mb_split
+preg_grep
+preg_match
+preg_match_all
+preg_replace
+preg_replace_callback
+preg_replace_callback_array
+preg_split

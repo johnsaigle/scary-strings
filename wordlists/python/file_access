@@ -1,0 +1,14 @@
+extractall
+os.chmod
+os.chown
+os.remove
+os.rename
+os.unlink
+read_text
+shutil.copy
+shutil.move
+shutil.rmtree
+tarfile.open
+tempfile.mktemp
+write_text
+zipfile.ZipFile

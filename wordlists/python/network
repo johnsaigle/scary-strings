@@ -1,0 +1,10 @@
+aiohttp.ClientSession
+http.client.HTTPConnection
+httpx.get
+httpx.post
+requests.get
+requests.post
+requests.request
+socket.socket
+urllib.request.urlopen
+urlopen

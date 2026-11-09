@@ -1,9 +1,13 @@
+=~
 backticks
 do
 eval
 exec
 open
+qr
 qx
+rand
 require
+srand
 system
 use

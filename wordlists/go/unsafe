@@ -1,2 +1,6 @@
+CompareAndSwapPointer
 reflect
+StorePointer
+SwapPointer
 unsafe
+unsafe.Pointer

@@ -1,6 +1,9 @@
+dill.loads
+jsonpickle.decode
 marshal.loads
 pickle.dumps
 pickle.loads
 shelve.open
+torch.load
 yaml.load
 yaml.unsafe_load

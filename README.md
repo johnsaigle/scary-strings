@@ -20,95 +20,72 @@ Scanning for these strings is a good way to improve the security of your app. Ty
 for doing things safely according to the language you're using. If you can verify that such function calls are handled safely, 
 great! Your app is more secure than when you started.
 
+## Usage
+
+Each file is one search term per line. Every directory also has an `all` file
+that merges its subcategories (regenerate with `make`).
+
+```sh
+# Fixed-string search for every Go scary string, with line numbers
+rg -n -F -f wordlists/go/all path/to/repo
+
+# Same with grep
+grep -rnF -f wordlists/python/all --include='*.py' path/to/repo
+
+# Whole-word matches only, to cut noise from short names like `exec`
+rg -n -w -F -f wordlists/php/os_command_execution path/to/repo
+
+# Count hits per term to find hot spots
+rg -o -N -F -f wordlists/javascript/dom-xss src | sort | uniq -c | sort -rn
+
+# Lint suppressions and developer comments are language-agnostic
+rg -n -F -f wordlists/linters/all -f wordlists/comments/all .
+```
+
+`wordlists/web` holds HTTP error strings for black-box testing: load it into
+Burp's match/grep settings to flag responses that leak stack traces.
+
+For reusable named patterns, see [gf](https://github.com/tomnomnom/gf) and its
+[examples](https://github.com/tomnomnom/gf/blob/master/examples/sec.json); the
+lists here can be dropped into a gf pattern's `patterns` array.
+
 ### Wordlists
 
 <!-- To update:
-:r!tree wordlists
+:r!tree -d wordlists
 -->
 ```
 wordlists
 ├── blockchain
-│   └── all
+│   ├── cosmossdk
+│   ├── evm
+│   ├── solana
+│   └── sui
+├── c
 ├── comments
-│   ├── all
-│   ├── derogatory
-│   ├── security
-│   └── todo
-├── cosmossdk
-│   ├── abci
-│   ├── module-auth
-│   ├── module-authz
-│   ├── module-bank
-│   ├── module-group
-│   └── module-staking
+├── cpp
 ├── cryptography
-│   └── all
 ├── go
-│   ├── all
-│   ├── cryptography
-│   ├── db-access
-│   ├── deprecated
-│   ├── err
-│   ├── randomness
-│   └── unsafe
 ├── java
-│   ├── db_access
-│   ├── file_access
-│   ├── file_inclusion
-│   ├── os_command_execution
-│   └── url_redirect
 ├── javascript
-│   ├── all
-│   ├── deprecated
-│   ├── dom-xss
-│   ├── generic
-│   ├── randomness
-│   ├── react
-│   └── redos
 ├── linters
-│   └── all
+├── llm
+│   └── slopsquat
+│       ├── fake
+│       │   ├── javascript
+│       │   └── python
+│       └── unofficial
+│           └── go
+├── lotp
+├── lua
+├── misc
 ├── perl
-│   └── all
 ├── php
-│   ├── all
-│   ├── db_access
-│   ├── dynamic_code_execution
-│   ├── file_access
-│   ├── file_inclusion
-│   ├── os_command_execution
-│   ├── randomness
-│   ├── redos
-│   ├── serialization
-│   ├── sockets
-│   ├── superglobals
-│   ├── url_redirection
-│   └── xxe
 ├── python
-│   ├── all
-│   ├── bypass
-│   ├── object_serialization
-│   ├── os_command_execution
-│   └── string_formatting
+├── ruby
 ├── rust
-│   ├── all
-│   ├── clone
-│   ├── panic-macros
-│   ├── randomness
-│   ├── resource-exhaustion
-│   ├── slices
-│   ├── unsafe
-│   ├── unwrap
-│   └── vectors
 ├── secrets
-│   ├── all
-│   ├── api-keys
-│   └── public-keys
-├── solana
-│   └── all
-└── solidity
-    └── all
-
-16 directories, 65 files
+└── web
 ```
 
 ## Sources
@@ -124,6 +101,9 @@ listed below. Note that these books were published in 2011 so some of the inform
 - [The Art of Software Security Assessment](https://www.oreilly.com/library/view/the-art-of/0321444426/).
 
 ## Similar projects
+
+- [awesome-list-of-secrets-in-environment-variables](https://github.com/Puliczek/awesome-list-of-secrets-in-environment-variables)
+- [Capslock](https://github.com/google/capslock) (Go capability analysis; source of several Go lists)
 
 - [SecLists](https://github.com/danielmiessler/SecLists)
 - [Assetnote Wordlists](https://wordlists.assetnote.io/)

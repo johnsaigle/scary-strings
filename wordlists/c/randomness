@@ -1,0 +1,11 @@
+drand48
+erand48
+lrand48
+mrand48
+nrand48
+rand
+random
+rand_r
+srand
+srand48
+srandom

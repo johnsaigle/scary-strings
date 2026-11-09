@@ -1,0 +1,11 @@
+debug.SetGCPercent
+debug.SetMaxStack
+debug.SetMaxThreads
+debug.SetPanicOnFault
+runtime.Breakpoint
+runtime/cgo
+runtime.Goexit
+runtime/pprof
+runtime.SetCgoTraceback
+runtime.SetFinalizer
+runtime.UnlockOSThread

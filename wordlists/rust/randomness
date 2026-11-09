@@ -1,9 +1,15 @@
+fastrand
+oorandom
 Pcg32
 Pcg64
 Pcg64Mcg
 SmallRng
 SplitMix64
 StepRng
+Xoroshiro128PlusPlus
 XorShiftRng
+Xoshiro128PlusPlus
+Xoshiro128StarStar
 Xoshiro256Plus
 Xoshiro256PlusPlus
+Xoshiro256StarStar

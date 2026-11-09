@@ -25,3 +25,4 @@ Stat
 Symlink
 Truncate
 WriteFile
+WriteHeapDump

@@ -1,0 +1,6 @@
+=~
+gsub
+match?
+Regexp.compile
+Regexp.new
+scan

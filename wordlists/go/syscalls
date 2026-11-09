@@ -1,0 +1,8 @@
+golang.org/x/sys/unix
+golang.org/x/sys/windows
+golang.org/x/sys/windows/registry
+syscall
+syscall.Exec
+syscall.ForkExec
+syscall.RawSyscall
+syscall.Syscall

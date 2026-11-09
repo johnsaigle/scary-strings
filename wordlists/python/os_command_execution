@@ -1,7 +1,15 @@
+asyncio.create_subprocess_exec
+asyncio.create_subprocess_shell
 eval
 exec
+os.execv
+os.execve
 os.popen
+os.spawnl
+os.spawnv
 os.system
+pty.spawn
+shell=True
 subprocess.call
 subprocess.check_call
 subprocess.check_output

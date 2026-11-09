@@ -1,0 +1,4 @@
+CERT_NONE
+check_hostname=False
+ssl._create_unverified_context
+verify=False

@@ -1,0 +1,5 @@
+ALLOWED_HOSTS
+csrf_exempt
+debug=True
+DEBUG = True
+SECRET_KEY
