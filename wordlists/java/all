@@ -23,10 +23,14 @@ new File
 newInstance
 ObjectInputStream
 ObjectOutputStream
+Pattern.compile
+Pattern.matches
 ProcessBuilder
 readObject
 readResolve
 readUnshared
+replaceAll
+replaceFirst
 Runtime.exec
 Runtime.getRuntime
 SAXParser

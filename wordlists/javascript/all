@@ -8,6 +8,7 @@ child_process
 _.clone
 _.cloneDeep
 constructor
+crypto.pseudoRandomBytes
 dangerouslySetInnerHtml
 _.defaults
 _.defaultsDeep
@@ -34,6 +35,7 @@ insertAfter
 insertBefore
 jQuery.parseHTML
 match
+matchAll
 Math.random
 _.merge
 _.mergeWith
@@ -49,6 +51,7 @@ Reflect.defineProperty
 Reflect.get
 Reflect.getPrototypeOf
 Reflect.set
+RegExp
 replaceAll
 replaceWith
 serialize

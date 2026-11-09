@@ -1,0 +1,6 @@
+pcre2_compile
+pcre2_match
+pcre_compile
+pcre_exec
+regcomp
+regexec

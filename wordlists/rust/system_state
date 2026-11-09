@@ -1,0 +1,5 @@
+args_os
+current_exe
+env::args
+env::temp_dir
+temp_dir

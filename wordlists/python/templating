@@ -1,0 +1,5 @@
+autoescape=False
+jinja2.Template
+mark_safe
+Markup
+render_template_string

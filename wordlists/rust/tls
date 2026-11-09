@@ -1,0 +1,7 @@
+danger_accept_invalid_certs
+danger_accept_invalid_hostnames
+dangerous
+DangerousClientConfig
+ServerCertVerifier
+set_verify
+SslVerifyMode::NONE

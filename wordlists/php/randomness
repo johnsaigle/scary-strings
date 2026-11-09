@@ -1,4 +1,14 @@
+array_rand
+getrandmax
+lcg_value
+mt_getrandmax
 mt_rand
 mt_srand
 rand
+Random\Engine\Mt19937
+Random\Engine\PcgOneseq128XslRr64
+Random\Engine\Xoshiro256StarStar
+shuffle
 srand
+str_shuffle
+uniqid

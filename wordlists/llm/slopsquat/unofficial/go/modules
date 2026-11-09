@@ -1,2 +1,6 @@
+benbjohnson/clock
 davecgh/go-spew
+gopkg.in/godo.v2
+mitchellh/go-homedir
+pkg/errors
 sashabaranov/go-openai

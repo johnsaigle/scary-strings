@@ -1,0 +1,7 @@
+cursor.execute
+executemany
+executescript
+extra
+raw
+RawSQL
+sqlalchemy.text
